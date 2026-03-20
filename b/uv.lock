@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.14"
+
+[[package]]
+name = "a"
+version = "0.1.0"
+source = { editable = "../a" }
+
+[[package]]
+name = "b"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "a" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "a", editable = "../a" }]
